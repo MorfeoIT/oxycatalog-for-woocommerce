@@ -1,0 +1,340 @@
+# Copyright (C) 2026 Oxysoft
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: OxyCatalog – PDF Product Catalog for WooCommerce 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oxycatalog-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-09-01T16:30:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: oxycatalog-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: oxycatalog-for-woocommerce.php
+msgid "OxyCatalog – PDF Product Catalog for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: oxycatalog-for-woocommerce.php
+msgid "https://oxywp.com/plugins/oxycatalog-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: oxycatalog-for-woocommerce.php
+msgid "Build a printable PDF product catalogue from a WooCommerce shop, organised by category and subcategory: a table with thumbnails, section headings and PDF bookmarks."
+msgstr ""
+
+#. Author of the plugin
+#: oxycatalog-for-woocommerce.php
+msgid "Oxysoft"
+msgstr ""
+
+#. Author URI of the plugin
+#: oxycatalog-for-woocommerce.php
+msgid "https://oxysoft.it/"
+msgstr ""
+
+#. translators: 1: required PHP version, 2: required WordPress version.
+#: oxycatalog-for-woocommerce.php:170
+#, php-format
+msgid "OxyCatalog needs PHP %1$s or later and WordPress %2$s or later. It has not been started."
+msgstr ""
+
+#: src/Admin/Downloads.php:173
+msgid "You are not allowed to do that."
+msgstr ""
+
+#: src/Admin/Menu.php:59
+#: src/Admin/Menu.php:60
+#: src/Admin/Screen.php:132
+msgid "PDF Catalogue"
+msgstr ""
+
+#. translators: 1: number of rows, 2: number of pages, 3: seconds, 4: megabytes.
+#: src/Admin/Screen.php:107
+#, php-format
+msgid "About %1$s rows, %2$s pages, %3$s seconds, and it needs about %4$s MB."
+msgstr ""
+
+#: src/Admin/Screen.php:108
+#: src/Admin/Screen.php:486
+msgid "Nothing selected yet."
+msgstr ""
+
+#: src/Admin/Screen.php:109
+msgid "This is more than this site allows. Untick some categories, or turn the picture column off."
+msgstr ""
+
+#: src/Admin/Screen.php:122
+msgid "You are not allowed to build catalogues."
+msgstr ""
+
+#: src/Admin/Screen.php:147
+msgid "Categories"
+msgstr ""
+
+#: src/Admin/Screen.php:150
+msgid "This shop has no product categories yet."
+msgstr ""
+
+#: src/Admin/Screen.php:152
+msgid "Tick nothing to print the whole shop."
+msgstr ""
+
+#: src/Admin/Screen.php:167
+msgid "Tick all"
+msgstr ""
+
+#: src/Admin/Screen.php:168
+msgid "Untick all"
+msgstr ""
+
+#: src/Admin/Screen.php:185
+msgid "Queue the catalogue"
+msgstr ""
+
+#: src/Admin/Screen.php:212
+msgid "Catalogues built"
+msgstr ""
+
+#: src/Admin/Screen.php:217
+msgid "The background queue is not available. Catalogues cannot be built until WooCommerce is active."
+msgstr ""
+
+#: src/Admin/Screen.php:222
+msgid "Nothing yet. The first one will appear here when it is ready."
+msgstr ""
+
+#: src/Admin/Screen.php:228
+msgid "Catalogue"
+msgstr ""
+
+#: src/Admin/Screen.php:229
+msgid "Asked for"
+msgstr ""
+
+#: src/Admin/Screen.php:230
+msgid "State"
+msgstr ""
+
+#: src/Admin/Screen.php:231
+msgid "Size"
+msgstr ""
+
+#: src/Admin/Screen.php:251
+msgid "Waiting"
+msgstr ""
+
+#: src/Admin/Screen.php:252
+msgid "Building"
+msgstr ""
+
+#: src/Admin/Screen.php:253
+msgid "Ready"
+msgstr ""
+
+#: src/Admin/Screen.php:254
+msgid "Failed"
+msgstr ""
+
+#: src/Admin/Screen.php:260
+msgid "The queue never picked this up. WordPress cron only runs when somebody visits the site, and some installations switch it off."
+msgstr ""
+
+#: src/Admin/Screen.php:261
+msgid "The build stopped without finishing. Running out of memory is the usual cause: try fewer categories, or turn the picture column off."
+msgstr ""
+
+#: src/Admin/Screen.php:262
+msgid "Nothing matched once the filters were applied."
+msgstr ""
+
+#. translators: 1: number of pages, 2: number of products.
+#: src/Admin/Screen.php:275
+#, php-format
+msgid "%1$s pages, %2$s products"
+msgstr ""
+
+#. translators: %s: how many seconds the build has been running.
+#: src/Admin/Screen.php:306
+#, php-format
+msgid "%s s so far"
+msgstr ""
+
+#: src/Admin/Screen.php:325
+msgid "Download"
+msgstr ""
+
+#: src/Admin/Screen.php:332
+msgid "Remove"
+msgstr ""
+
+#. translators: %s: number of products filed directly in this category.
+#: src/Admin/Screen.php:358
+#, php-format
+msgid "%s product"
+msgid_plural "%s products"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/Screen.php:382
+msgid "What goes in"
+msgstr ""
+
+#: src/Admin/Screen.php:384
+msgid "Include subcategories of what is ticked"
+msgstr ""
+
+#: src/Admin/Screen.php:385
+msgid "Leave out categories with nothing in them"
+msgstr ""
+
+#: src/Admin/Screen.php:386
+msgid "Leave out products that are out of stock"
+msgstr ""
+
+#: src/Admin/Screen.php:388
+msgid "Columns"
+msgstr ""
+
+#: src/Admin/Screen.php:389
+msgid "The product name is always printed."
+msgstr ""
+
+#: src/Admin/Screen.php:392
+msgid "Picture"
+msgstr ""
+
+#: src/Admin/Screen.php:393
+#: templates/pdf/table.php:26
+msgid "SKU"
+msgstr ""
+
+#: src/Admin/Screen.php:394
+#: templates/pdf/table.php:29
+msgid "Price"
+msgstr ""
+
+#: src/Admin/Screen.php:395
+msgid "Short description"
+msgstr ""
+
+#: src/Admin/Screen.php:396
+#: templates/pdf/table.php:30
+msgid "Availability"
+msgstr ""
+
+#: src/Admin/Screen.php:403
+msgid "The page"
+msgstr ""
+
+#: src/Admin/Screen.php:405
+msgid "Title on the footer"
+msgstr ""
+
+#: src/Admin/Screen.php:411
+msgid "Paper"
+msgstr ""
+
+#: src/Admin/Screen.php:421
+msgid "Orientation"
+msgstr ""
+
+#: src/Admin/Screen.php:425
+msgid "Portrait"
+msgstr ""
+
+#: src/Admin/Screen.php:430
+msgid "Landscape"
+msgstr ""
+
+#: src/Admin/Screen.php:434
+msgid "Margin, in millimetres"
+msgstr ""
+
+#: src/Admin/Screen.php:442
+msgid "Layout"
+msgstr ""
+
+#: src/Admin/Screen.php:485
+msgid "Before you press the button"
+msgstr ""
+
+#. translators: %s: the site's PHP memory limit, in megabytes.
+#: src/Admin/Screen.php:492
+#, php-format
+msgid "This site allows PHP %s MB. The estimate comes from measured runs; a shop with very long descriptions will differ."
+msgstr ""
+
+#: src/Admin/Screen.php:510
+msgid "Nothing matched. Every category you picked is empty once the filters are applied."
+msgstr ""
+
+#: src/Admin/Screen.php:511
+msgid "That selection needs more memory than this site allows. Untick some categories, or turn the picture column off."
+msgstr ""
+
+#: src/Admin/Screen.php:512
+msgid "That request could not be verified. Please try again."
+msgstr ""
+
+#: src/Admin/Screen.php:513
+msgid "That catalogue is no longer on the server."
+msgstr ""
+
+#: src/Admin/Screen.php:514
+msgid "There is no background queue to build this on. WooCommerce provides it, so check that WooCommerce is active."
+msgstr ""
+
+#: src/Admin/Screen.php:518
+msgid "Queued. It will appear below when it is ready; this page does not refresh by itself."
+msgstr ""
+
+#: src/Admin/Screen.php:519
+msgid "Removed."
+msgstr ""
+
+#: src/Catalog/CatalogBuilder.php:276
+msgid "Out of stock"
+msgstr ""
+
+#: src/Catalog/CatalogBuilder.php:279
+msgid "On backorder"
+msgstr ""
+
+#: src/Catalog/CatalogBuilder.php:282
+msgid "In stock"
+msgstr ""
+
+#. translators: 1: required WooCommerce version, 2: the WooCommerce version running on this site.
+#: src/Infrastructure/WooCommerce.php:94
+#, php-format
+msgid "OxyCatalog needs WooCommerce %1$s or later. This site runs %2$s, so OxyCatalog has not been started."
+msgstr ""
+
+#: src/Infrastructure/WooCommerce.php:98
+msgid "OxyCatalog needs WooCommerce, which is not active. There are no products to build a catalogue from until it is."
+msgstr ""
+
+#: src/Pdf/TableLayout.php:71
+msgid "Table with thumbnails"
+msgstr ""
+
+#. translators: 1: current page number, 2: total number of pages.
+#: templates/pdf/furniture.php:33
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+#: templates/pdf/table.php:27
+msgid "Product"
+msgstr ""
+
+#: templates/pdf/table.php:28
+msgid "Description"
+msgstr ""

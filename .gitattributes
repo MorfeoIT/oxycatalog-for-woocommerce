@@ -1,0 +1,18 @@
+# Questo repository memorizza tutto con ritorni a capo Unix.
+#
+# Senza questa riga, su Windows core.autocrlf=true fa uscire da `git archive`
+# uno script di shell con i ritorni a capo di Windows, e bash non lo esegue:
+# "set: pipefail: invalid option name" su una riga che e' corretta. Il
+# pacchetto si costruisce su Linux, quindi build.sh deve poter partire da un
+# archivio esportato da qualunque macchina.
+* text=auto eol=lf
+
+# Binari: nessuna conversione, mai.
+*.png binary
+*.jpg binary
+*.gif binary
+*.ttf binary
+*.otf binary
+*.zip binary
+*.pdf binary
+*.mo binary

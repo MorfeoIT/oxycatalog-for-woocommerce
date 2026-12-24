@@ -1,0 +1,18 @@
+/vendor/
+/node_modules/
+/.phpunit.cache/
+/build/
+*.zip
+.phpcs-cache
+.phpunit.result.cache
+*.log
+.DS_Store
+Thumbs.db
+
+# Output delle prove a mano in scripts/smoke/
+/scripts/smoke/screen.html
+/scripts/smoke/thumbs/
+/scripts/smoke/mpdf-tmp/
+/scripts/smoke/*.pdf
+/scripts/smoke/node_modules/
+/scripts/smoke/package-lock.json

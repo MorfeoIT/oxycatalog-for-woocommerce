@@ -1,0 +1,106 @@
+/* OxyCatalog admin screen. */
+
+.oxycatalog-columns {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	margin-top: 16px;
+}
+
+.oxycatalog-panel {
+	flex: 1 1 340px;
+	min-width: 300px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	padding: 4px 20px 16px;
+}
+
+.oxycatalog-panel h2 {
+	font-size: 14px;
+	margin: 18px 0 6px;
+}
+
+/* I due bottoni sopra l'albero delle categorie. */
+.oxycatalog-tree-actions { margin: 0 0 8px; }
+
+.oxycatalog-tree,
+.oxycatalog-tree ul {
+	margin: 8px 0 0;
+	list-style: none;
+}
+
+.oxycatalog-tree ul {
+	margin-left: 22px;
+	border-left: 1px solid #dcdcde;
+	padding-left: 10px;
+}
+
+.oxycatalog-tree li {
+	margin: 2px 0;
+}
+
+.oxycatalog-tree label {
+	display: inline-block;
+	padding: 2px 0;
+}
+
+.oxycatalog-count {
+	color: #646970;
+	font-size: 12px;
+}
+
+/* A category with nothing of its own is still worth ticking when its
+   subcategories have products, so it is dimmed rather than disabled. */
+.oxycatalog-tree label.is-empty .oxycatalog-count {
+	opacity: 0.55;
+}
+
+.oxycatalog-estimate {
+	margin-top: 20px;
+	padding: 12px 16px;
+	background: #f6f7f7;
+	border-left: 4px solid #2271b1;
+}
+
+.oxycatalog-estimate-line {
+	font-size: 14px;
+	margin: 6px 0;
+}
+
+.oxycatalog-estimate.is-too-big {
+	border-left-color: #d63638;
+	background: #fcf0f1;
+}
+
+.oxycatalog-estimate.is-too-big .oxycatalog-estimate-line {
+	font-weight: 600;
+}
+
+.oxycatalog-archive {
+	margin-top: 12px;
+	max-width: 900px;
+}
+
+.oxycatalog-archive td,
+.oxycatalog-archive th {
+	vertical-align: middle;
+}
+
+/* A row still waiting or building is dimmed: there is nothing to do with it
+   yet, and the eye should go to the ones that are ready. */
+.oxycatalog-job.is-queued td,
+.oxycatalog-job.is-running td {
+	color: #646970;
+}
+
+.oxycatalog-job.is-failed td:first-child {
+	box-shadow: inset 4px 0 0 #d63638;
+}
+
+.oxycatalog-job.is-done td:first-child {
+	box-shadow: inset 4px 0 0 #00a32a;
+}
+
+.oxycatalog-delete {
+	color: #b32d2e;
+}
