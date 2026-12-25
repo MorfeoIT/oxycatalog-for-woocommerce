@@ -10,6 +10,10 @@ product sheet are PRO.
 Admin-side only: whoever runs the shop picks the categories and downloads the
 file. There is no public page and no customer-facing download.
 
+![Choosing the categories, the columns and the page](.github/catalog.png)
+
+Installable zip: [Releases](https://github.com/MorfeoIT/oxycatalog-for-woocommerce/releases/latest). WordPress 6.5+, WooCommerce 8.2+, PHP 8.1+.
+
 ## Status
 
 Version 0.1.0, in development. `CHANGELOG.md` says what exists at any point.
