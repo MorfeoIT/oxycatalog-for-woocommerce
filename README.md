@@ -1,5 +1,7 @@
 # OxyCatalog – PDF Product Catalog for WooCommerce
 
+[![CI](https://github.com/MorfeoIT/oxycatalog-for-woocommerce/actions/workflows/ci.yml/badge.svg)](https://github.com/MorfeoIT/oxycatalog-for-woocommerce/actions/workflows/ci.yml)
+
 Builds a printable PDF catalogue from a WooCommerce shop, organised by category
 and subcategory.
 
@@ -16,7 +18,7 @@ Installable zip: [Releases](https://github.com/MorfeoIT/oxycatalog-for-woocommer
 
 ## Status
 
-Version 0.1.0, in development. `CHANGELOG.md` says what exists at any point.
+`CHANGELOG.md` says what exists at any point.
 The product page is
 [oxywp.com/plugins/oxycatalog-for-woocommerce](https://oxywp.com/plugins/oxycatalog-for-woocommerce/).
 
