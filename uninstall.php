@@ -46,3 +46,7 @@ wp_clear_scheduled_hook( 'oxycatalog_maintenance' );
 
 delete_transient( 'oxycatalog_counts_all' );
 delete_transient( 'oxycatalog_counts_instock' );
+
+// What the update check remembers of the product site's last answer. It
+// expires by itself; it is removed here so that nothing of the plugin is left.
+delete_transient( 'oxycatalog_self_update' );
