@@ -2,13 +2,14 @@
 /**
  * Plugin Name:       OxyCatalog – PDF Product Catalog for WooCommerce
  * Plugin URI:        https://oxywp.com/plugins/oxycatalog-for-woocommerce/
+ * Update URI:        https://oxywp.com/plugins/oxycatalog-for-woocommerce/
  * Description:       Build a printable PDF product catalogue from a WooCommerce shop, organised by category and subcategory: a table with thumbnails, section headings and PDF bookmarks.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.5
  * Requires PHP:      8.1
  * Requires Plugins:  woocommerce
  * WC requires at least: 8.2
- * WC tested up to:   11.0
+ * WC tested up to:   11.4
  * Author:            Oxysoft
  * Author URI:        https://oxysoft.it/
  * License:           GPL-2.0-or-later
@@ -28,7 +29,17 @@ use Oxysoft\OxyCatalog\Infrastructure\WooCommerce;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION     = '0.1.0';
+// Updates come from the product site, because this plugin is not in the
+// WordPress.org directory. The file is left out of a build made for the
+// directory, where updating from anywhere else is not allowed. It is loaded
+// before everything else and whatever the requirements below say: a site
+// this version cannot run on is exactly the one that needs the next.
+if ( is_readable( __DIR__ . '/self-update.php' ) ) {
+	require_once __DIR__ . '/self-update.php';
+	SelfUpdate\register();
+}
+
+const VERSION     = '0.1.1';
 const PLUGIN_FILE = __FILE__;
 const MIN_PHP     = '8.1';
 const MIN_WP      = '6.5';

@@ -2,9 +2,9 @@
 Contributors: oxysoft
 Tags: woocommerce, catalog, pdf, price list, products
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -117,7 +117,22 @@ on the job and says so rather than leaving it waiting for ever.
 Yes. Copy any file from the plugin's `templates/pdf/` directory into
 `oxycatalog/pdf/` in your theme and edit it there; your copy survives updates.
 
+== External services ==
+
+This plugin is not in the WordPress.org directory, so it asks the site it is distributed from, oxywp.com, whether a newer version exists.
+
+* What is requested: one small file, https://oxywp.com/downloads/oxycatalog-for-woocommerce.json, when WordPress checks for updates (about twice a day) and when you open the Updates screen. When you choose to update, the new package is downloaded from the same site and compared with its published checksum before it is installed.
+* What is sent: the plugin's name and version, in the User-Agent of the request. Nothing about your site: no address, no email, no usage data. As with any request, the server sees the IP address it comes from.
+* How to switch it off: add `define( 'OXYWP_DISABLE_UPDATE_CHECKS', true );` to wp-config.php. The plugin then asks nothing at all, and new versions are installed by hand.
+
+oxywp.com is run by Oxysoft. Privacy policy: https://oxywp.com/privacy.html
+
 == Changelog ==
+
+= 0.1.1 =
+* Updates arrive on their own. This plugin is not in the WordPress.org directory, so until now a site was never told that a new version existed: from this one on WordPress shows it on the Plugins screen like any other update, and the package is checked against its published checksum before it is installed. "External services" below says exactly what is asked and how to switch it off.
+* The PDF engine is updated to mPDF 8.4.0 and FPDI 2.6.12, which close the security advisories published against the versions shipped until now.
+* Tested with WordPress 7.2 and WooCommerce 11.4.
 
 = 0.1.0 =
 * First release.

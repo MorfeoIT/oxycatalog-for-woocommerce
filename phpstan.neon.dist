@@ -3,6 +3,7 @@ parameters:
     paths:
         - src
         - oxycatalog-for-woocommerce.php
+        - self-update.php
         - uninstall.php
     bootstrapFiles:
         - tests/phpstan-bootstrap.php

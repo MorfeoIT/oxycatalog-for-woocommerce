@@ -5,6 +5,17 @@ le versioni seguono [SemVer](https://semver.org/lang/it/).
 
 ## [Non rilasciato]
 
+### 0.1.1 - aggiornamenti da oxywp.com, mPDF 8.4.0 (31/12/2026)
+
+`self-update.php` e l'intestazione `Update URI`: il plugin non sta su wordpress.org,
+quindi un sito non veniva mai avvisato di una versione nuova. Ora la domanda va a
+oxywp.com e il pacchetto si installa solo se la sua impronta SHA-256 corrisponde a
+quella pubblicata. Il file e' generato dal modello di famiglia (sito-oxysoft,
+`strumenti/aggiornatore-plugin/`): si modifica il modello, mai la copia.
+
+mPDF 8.3.1 -> 8.4.0 e FPDI 2.6.8 -> 2.6.12: `composer audit --locked --no-dev` torna
+a zero avvisi. Provato con WordPress 7.2 e WooCommerce 11.4.
+
 ### Contratto di estensione 1.1 (01/09/2026)
 
 Tre agganci per gli add-on, aggiunti per il PRO ma pubblici per chiunque:

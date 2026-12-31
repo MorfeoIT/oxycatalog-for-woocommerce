@@ -4,6 +4,7 @@
 
     <file>src</file>
     <file>oxycatalog-for-woocommerce.php</file>
+    <file>self-update.php</file>
     <file>uninstall.php</file>
     <file>templates</file>
 

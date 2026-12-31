@@ -67,7 +67,7 @@ fi
 # that is what left-over development tooling looks like. Shipping it is how the
 # bundling is declared rather than merely present.
 echo "==> Staging runtime files"
-for item in "${SLUG}.php" uninstall.php readme.txt LICENSE composer.json src templates languages assets vendor; do
+for item in "${SLUG}.php" self-update.php uninstall.php readme.txt LICENSE composer.json src templates languages assets vendor; do
 	if [ -e "${ROOT}/${item}" ]; then
 		cp -R "${ROOT}/${item}" "${STAGE}/"
 	fi
@@ -119,6 +119,14 @@ fi
 # The plugin file has to be one directory down, or WordPress will not find it.
 if ! grep -q " ${SLUG}/${SLUG}.php$" <<< "${LISTING}"; then
 	echo "    FAIL: ${SLUG}/${SLUG}.php is not in the archive." >&2
+	exit 1
+fi
+
+# The file that tells a site a newer version exists. This plugin is not in the
+# WordPress.org directory: a package without it is a version nobody is ever
+# offered an update from.
+if ! grep -q " ${SLUG}/self-update.php$" <<< "${LISTING}"; then
+	echo "    FAIL: ${SLUG}/self-update.php is not in the archive." >&2
 	exit 1
 fi
 
